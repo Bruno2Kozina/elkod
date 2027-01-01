@@ -45,7 +45,7 @@ export default function Footer() {
 				</Container>
 				<Separator />
 				<BottomFooter>
-					<p>Copyright © 2025 ELKOD</p>
+					<p>Copyright © <span suppressHydrationWarning>{new Date().getFullYear()}</span> ELKOD</p>
 					<LegalLinks>
 						<Link href="/politika-privatnosti">Politika privatnosti</Link>
 						<Link href="/kolacici">Politika kolačića</Link>
